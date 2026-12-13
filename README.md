@@ -1,4 +1,4 @@
-alterrafetch 1.0 released on the 29th!
+alterrafetch 2.0 released today on the 13th!
 to install alterrafetch git clone it first aka the universal install
 1 git clone it 
 ```bash
@@ -12,7 +12,7 @@ if you dont have make installed install it thru your package manager
 ```bash
 debian/ubuntu/mint/kali sudo apt install make
 fedora sudo dnf install make
-arch/manjaro/endeavor/cachyos sudo pacman -S make
+arch/manjaro/endeavor/cachyos/nlackarch sudo pacman -S make
 ```
 3 install it
 ```bash
@@ -42,19 +42,4 @@ unsupported operating systems
 windows 11 10
 Ios 27 26 18 17
 android 12 11 10
-```
-upcoming ports
-```here
-freebsd 15 14
-openbsd
-netbsd
-opensuse
-voidlinux
-```
-ports that will never come
-```here
-wubuntu
-uwuntu
-pearos
-ubuntu unity
 ```
