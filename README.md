@@ -1,4 +1,4 @@
-gorefetch (formally alterrafetch) is like fastfetch & neofetch but with a gorebox theming 
+gorefetch (formally alterrafetch) is like fastfetch & neofetch but with a gorebox theming,
 to install gorefetch git clone it first aka the universal install
 1 git clone it 
 ```bash
