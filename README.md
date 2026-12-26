@@ -12,7 +12,7 @@ if you dont have make installed install it thru your package manager
 ```bash
 debian/ubuntu/mint/kali sudo apt install make
 fedora sudo dnf install make
-arch/manjaro/endeavor/cachyos/nlackarch sudo pacman -S make
+arch/manjaro/endeavor/cachyos/blackarch sudo pacman -S make
 ```
 3 install it
 ```bash
